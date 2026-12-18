@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: stealthkit
-  version: "1.1.1"
+  version: "1.1.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/stealthkit-${{ version }}.tar.gz
-  sha256: 8f6d658cce5e305e2acc95845c8f6b08b8323410ad8c93358f9a456ee8f310cd
+  sha256: 706e86e19447211400363eb4d469a13a8daa33504161f350191b0b6e91da98ef
 
 build:
   number: 0
